@@ -2,7 +2,7 @@
 
 **Custom applications, data analytics, and AI automation.**
 
-Founded by [Stephen Baughn](https://github.com/stevotcp), The Consulting Project helps organizations simplify complex workflows through software, data, and technology consulting.
+Founded by [Stephen Baughn](https://github.com/stevotcp), The Consulting Project helps organizations simplify complex workflows through software, data, and technology consulting. [Explore Stephen's background and experience](https://stephenbaughn.com).
 
 ## Our products
 
@@ -17,6 +17,10 @@ Supplemental study guides and practice for Florida students in grades 5–12, wi
 Government contracting intelligence in development: opportunity discovery, relationship management, market intelligence, and AI-assisted proposal drafting.
 
 **Preparing for launch.** [Join the waitlist](https://bideasier.com) · [Product overview](https://github.com/The-Consulting-Project/bideasier)
+
+## Other ventures
+
+[Space Coast Web Solutions](https://spacecoastwebsolutions.com) is a DBA of The Consulting Project, LLC, providing web design, hosting, and local SEO for small businesses across Brevard County, Florida.
 
 ## Work with us
 
