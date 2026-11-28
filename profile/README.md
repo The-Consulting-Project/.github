@@ -18,6 +18,12 @@ Federal opportunity discovery and capture in development. The first release focu
 
 **Preparing for launch.** [Join the waitlist](https://bideasier.com) · [Product overview](https://github.com/The-Consulting-Project/bideasier) · [Founder case study](https://github.com/The-Consulting-Project/bideasier/blob/main/CASE-STUDY.md)
 
+## Client delivery
+
+**Brevard Ballet:** a public website and custom studio-management portal connecting program discovery with enrollment and studio operations.
+
+[Read the client case study](https://github.com/The-Consulting-Project/client-delivery/blob/main/BREVARD-BALLET.md) · [Visit Brevard Ballet](https://brevardballet.com)
+
 ## Managed security for small teams
 
 MFA rollout readiness, old-account closure, and reviews of who can change security-sensitive settings. Each engagement starts with a reviewed dry run and before evidence, followed by approved changes and after evidence.
