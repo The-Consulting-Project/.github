@@ -10,13 +10,23 @@ Founded by [Stephen Baughn](https://github.com/stevotcp), The Consulting Project
 
 Supplemental study guides and practice for Florida students in grades 5–12, with course notes, practice assessments, and answer explanations.
 
-[Explore courses](https://flstudyguide.com/catalog) · [Product overview](https://github.com/The-Consulting-Project/flstudyguide)
+[Explore courses](https://flstudyguide.com/catalog) · [Product overview](https://github.com/The-Consulting-Project/flstudyguide) · [Founder case study](https://github.com/The-Consulting-Project/flstudyguide/blob/main/CASE-STUDY.md)
 
 ### [BidEasier](https://bideasier.com)
 
 Federal opportunity discovery and capture in development. The first release focuses on discovery, pipeline tracking, contacts, and documents. AI features are planned for later.
 
-**Preparing for launch.** [Join the waitlist](https://bideasier.com) · [Product overview](https://github.com/The-Consulting-Project/bideasier)
+**Preparing for launch.** [Join the waitlist](https://bideasier.com) · [Product overview](https://github.com/The-Consulting-Project/bideasier) · [Founder case study](https://github.com/The-Consulting-Project/bideasier/blob/main/CASE-STUDY.md)
+
+## Managed security for small teams
+
+MFA rollout readiness, old-account closure, and reviews of who can change security-sensitive settings. Each engagement starts with a reviewed dry run and before evidence, followed by approved changes and after evidence.
+
+[Explore the synthetic security demonstration](https://github.com/The-Consulting-Project/managed-security) · [Discuss your team's needs](https://theconsultingproject.com/#contact)
+
+## Open-source tools
+
+Our [GBrain repository](https://github.com/The-Consulting-Project/gbrain) is a fork of [garrytan/gbrain](https://github.com/garrytan/gbrain), an upstream open-source project. FL Study Guide and BidEasier are TCP products; GBrain's original authorship and license belong to its upstream contributors.
 
 ## Other ventures
 
