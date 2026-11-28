@@ -14,7 +14,7 @@ Supplemental study guides and practice for Florida students in grades 5–12, wi
 
 ### [BidEasier](https://bideasier.com)
 
-Government contracting intelligence in development: opportunity discovery, relationship management, market intelligence, and AI-assisted proposal drafting.
+Federal opportunity discovery and capture in development. The first release focuses on discovery, pipeline tracking, contacts, and documents. AI features are planned for later.
 
 **Preparing for launch.** [Join the waitlist](https://bideasier.com) · [Product overview](https://github.com/The-Consulting-Project/bideasier)
 
